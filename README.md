@@ -1,6 +1,6 @@
 JokoScan v2.0 🔍
 
-Black Hat Elite Scanner — Author: Dwi Joko Purwanto (KARANGANYAR ELITE HACKER)
+Black Hat Elite Scanner — Author: Hmei7 (KARANGANYAR ELITE HACKER)
 
 JokoScan adalah tools scanner keamanan jaringan dan web yang menggabungkan puluhan tool reconnaissance, vulnerability scanning, dan information gathering dalam satu antarmuka berwarna. Cukup berikan satu target domain, dan JokoScan akan menjalankan serangkaian pemindaian secara otomatis.
 
