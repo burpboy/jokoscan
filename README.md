@@ -211,7 +211,7 @@ target ✅ Domain, URL, atau IP target
  \___/\_)__   \___)  (__)  (__)  (_)\
                                       
 BLACK HAT ELITE SCANNER v2.0
-Author: Dwi Joko Purwanto (KARANGANYAR ELITE HACKER)
+Author: Hmei7 (KARANGANYAR ELITE HACKER)
 Target: example.com
 Status: ONLINE
 ----------------------------------------
@@ -272,7 +272,7 @@ Belum ditentukan — hubungi penulis untuk informasi lebih lanjut.
 
 👤 Author
 
-Dwi Joko Purwanto
+Hmei7 
 KARANGANYAR ELITE HACKER
 🔹 Black Hat Elite Scanner v2.0
 
